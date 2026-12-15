@@ -1,0 +1,24 @@
+.venv/
+__pycache__/
+*.pyc
+*.xlsx
+*.xlsm
+*.csv
+*.sqlite3*
+*.pdf
+.env
+config.json
+donnees/*
+photos/*
+sorties/*
+!donnees/.gitkeep
+!photos/.gitkeep
+!sorties/.gitkeep
+
+config.sauvegarde_*.json
+config.options_mesrs.tmp
+
+# Ajouts V1.7 (mode automatique)
+donnees/identifiants.dat*
+*.tmp
+~$*

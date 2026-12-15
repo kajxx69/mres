@@ -1,0 +1,193 @@
+{
+  "url": "https://inscription.mesrs-ci.net",
+  "classeur": "",
+  "photos": "photos",
+  "sorties": "sorties",
+  "complements": "donnees/complements.csv",
+  "annee": "2025-2026",
+  "annee_libelle": "2025-2026",
+  "selecteur_annee": "",
+  "pause_secondes": 3,
+  "autoriser_inscription": false,
+  "controles": {
+    "validation_individuelle": true,
+    "date_naissance_obligatoire": true
+  },
+  "telecharger_fiches": false,
+  "automatique": {
+    "delai_annulation_secondes": 10,
+    "delai_connexion_manuelle_secondes": 300,
+    "erreurs_consecutives_max": 3,
+    "envois_incertains_max": 2,
+    "identifiants": "donnees/identifiants.dat",
+    "sources": [
+      {
+        "nom": "Masters",
+        "mots_cles": ["MASTER", "M1", "M2"],
+        "classeur": "",
+        "feuilles": ["M1", "M2"],
+        "niveau": "M1-M2",
+        "colonne_cni": "Actenais_Elev"
+      },
+      {
+        "nom": "L3",
+        "mots_cles": ["L3", "LICENCE"],
+        "classeur": "",
+        "feuilles": [],
+        "niveau": "L3",
+        "niveau_source": "L3"
+      }
+    ]
+  },  "classes": {},
+  "selecteur_annee_fiche": "",
+  "selecteur_niveau_fiche": "",
+  "selecteur_parcours_fiche": "",
+  "import_excel": {
+    "recherche_entete": 30,
+    "largeur_matricule": 0,
+    "alias": {},
+    "colonnes": {},
+    "alias_niveaux": {},
+    "feuilles": {}
+  },
+  "ordre_parcours_niveau": "parcours_niveau",
+  "regles_formulaire": {
+    "actif": true,
+    "civilites": {
+      "masculin": "monsieur",
+      "feminin": "mademoiselle"
+    },
+    "dupliquer_contact": true,
+    "situation": "Celibataire",
+    "decision": "admis",
+    "valeurs_administratives_confirmees": false,
+    "photo_commune": "photo_commune.png",
+    "photo_commune_autorisee": false,
+    "telephone_provisoire_autorise": false
+  },
+  "regles_classes": {
+    "niveaux": {
+      "L3": {
+        "libelle": "Licence 3 (L3)",
+        "id": "16",
+        "id_historique": "16"
+      },
+      "M1": {
+        "libelle": "Master 1 (M1)",
+        "id": "17"
+      },
+      "M2": {
+        "libelle": "Master 2 (M2)",
+        "id": "18"
+      }
+    },
+    "filieres": {
+      "MACG": {
+        "motif": "[LS]?MACG(?P<annee>[12])(?:[A-Z]|\\*|_ST\\*?)?",
+        "parc_libelle": "BTS FINANCES COMPTABILITE ET GESTION DES ENTREPRISES",
+        "parc_id": "42",
+        "parc_id_historique": "42",
+        "association_confirmee": true
+      },
+      "MAFIC": {
+        "motif": "[LS]?MAFIC(?P<annee>[12])(?:[A-Z]|\\*|_ST\\*?)?",
+        "parc_libelle": "BTS FINANCES COMPTABILITE ET GESTION DES ENTREPRISES",
+        "parc_id": "42",
+        "parc_id_historique": "42",
+        "association_confirmee": true
+      },
+      "MAFIDA": {
+        "motif": "[LS]?MAFIDA(?P<annee>[12])(?:[A-Z]|\\*|_ST\\*?)?",
+        "parc_libelle": "BTS FINANCES COMPTABILITE ET GESTION DES ENTREPRISES",
+        "parc_id": "42",
+        "parc_id_historique": "42",
+        "association_confirmee": true
+      },
+      "MAGIR": {
+        "motif": "[LS]?MAGIR(?P<annee>[12])(?:[A-Z]|\\*|_ST\\*?)?",
+        "parc_libelle": "BTS INFORMATIQUE DEVELOPPEUR D'APPLICATIONS",
+        "parc_id": "53",
+        "parc_id_historique": "53",
+        "association_confirmee": true
+      },
+      "MMA": {
+        "motif": "[LS]?MMA(?P<annee>[12])(?:[A-Z]|\\*|_ST\\*?)?",
+        "parc_libelle": "BTS GESTION COMMERCIALE",
+        "parc_id": "47",
+        "parc_id_historique": "47",
+        "association_confirmee": true
+      },
+      "MAE": {
+        "motif": "[LS]?MAE(?P<annee>[12])(?:[A-Z]|\\*|_ST\\*?)?",
+        "parc_libelle": "BTS RESSOURCES HUMAINES ET COMMUNICATION",
+        "parc_id": "59",
+        "parc_id_historique": "59",
+        "association_confirmee": true
+      },
+      "L3_RGL": {
+        "motif": "[SF]?LPRGL3(?:[A-Z]|\\*|_ST\\*?)?",
+        "niveau": "L3",
+        "parc_libelle": "BTS INFORMATIQUE DEVELOPPEUR D'APPLICATIONS",
+        "parc_id": "53",
+        "parc_id_historique": "53",
+        "association_confirmee": false
+      },
+      "L3_CF": {
+        "motif": "[SF]?LPCF3(?:[A-Z]|\\*|_ST\\*?)?",
+        "niveau": "L3",
+        "parc_libelle": "BTS FINANCES COMPTABILITE ET GESTION DES ENTREPRISES",
+        "parc_id": "42",
+        "parc_id_historique": "42",
+        "association_confirmee": false
+      },
+      "L3_ACG": {
+        "motif": "[SF]?LPACG3(?:[A-Z]|\\*|_ST\\*?)?",
+        "niveau": "L3",
+        "parc_libelle": "BTS FINANCES COMPTABILITE ET GESTION DES ENTREPRISES",
+        "parc_id": "42",
+        "parc_id_historique": "42",
+        "association_confirmee": false
+      },
+      "L3_GE": {
+        "motif": "[SF]?LPGE3(?:[A-Z]|\\*|_ST\\*?)?",
+        "niveau": "L3",
+        "parc_libelle": "BTS FINANCES COMPTABILITE ET GESTION DES ENTREPRISES",
+        "parc_id": "42",
+        "parc_id_historique": "42",
+        "association_confirmee": false
+      },
+      "L3_GRH": {
+        "motif": "[SF]?LPGRH3(?:[A-Z]|\\*|_ST\\*?)?",
+        "niveau": "L3",
+        "parc_libelle": "BTS RESSOURCES HUMAINES ET COMMUNICATION",
+        "parc_id": "59",
+        "parc_id_historique": "59",
+        "association_confirmee": false
+      },
+      "L3_CDM": {
+        "motif": "[SF]?LPCDM3(?:[A-Z]|\\*|_ST\\*?)?",
+        "niveau": "L3",
+        "parc_libelle": "BTS RESSOURCES HUMAINES ET COMMUNICATION",
+        "parc_id": "59",
+        "parc_id_historique": "59",
+        "association_confirmee": false
+      },
+      "L3_MA": {
+        "motif": "[SF]?LPMA3(?:[A-Z]|\\*|_ST\\*?)?",
+        "niveau": "L3",
+        "parc_libelle": "BTS GESTION COMMERCIALE",
+        "parc_id": "47",
+        "parc_id_historique": "47",
+        "association_confirmee": false
+      },
+      "L3_AD": {
+        "motif": "[SF]?LPAD3(?:[A-Z]|\\*|_ST\\*?)?",
+        "niveau": "L3",
+        "parc_libelle": "BTS ASSISTANAT DE DIRECTION",
+        "parc_id": "36",
+        "parc_id_historique": "36",
+        "association_confirmee": false
+      }
+    }
+  }
+}

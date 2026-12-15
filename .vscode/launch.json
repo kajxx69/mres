@@ -1,0 +1,74 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "MESRS - Reinscription AUTOMATIQUE (envois reels)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/main.py",
+      "args": [
+        "auto"
+      ],
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "MESRS - Structure Excel",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/main.py",
+      "args": [
+        "schema"
+      ],
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "MESRS - Audit local",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/main.py",
+      "args": [
+        "audit"
+      ],
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "MESRS - Releve des options (lecture seule)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/relever_options.py",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "MESRS - Preparation sans envoi",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/main.py",
+      "args": [
+        "preparer",
+        "--niveau",
+        "M1",
+        "--limite",
+        "1"
+      ],
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "MESRS - Audit Masters (Actenais_Elev)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/main.py",
+      "args": [
+        "audit",
+        "--niveau",
+        "M1-M2",
+        "--feuille",
+        "M1",
+        "--feuille",
+        "M2",
+        "--colonne-cni",
+        "Actenais_Elev"
+      ],
+      "console": "integratedTerminal"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "BTS ASSISTANAT DE DIRECTION": {
+    "parc_id": "36",
+    "classes": [
+      "SLPAD3",
+      "LPAD3"
+    ],
+    "niv_id": "16"
+  },
+  "BTS GESTION COMMERCIALE": {
+    "parc_id": "47",
+    "classes": [
+      "LPMA3",
+      "SLPMA3",
+      "FLPMA3"
+    ],
+    "niv_id": "16"
+  },
+  "BTS RESSOURCES HUMAINES ET COMMUNICATION": {
+    "parc_id": "59",
+    "classes": [
+      "LPCDM3",
+      "LPGRH3",
+      "SLPCDM3",
+      "FLPCDM3",
+      "SLPGRH3"
+    ],
+    "niv_id": "16"
+  },
+  "BTS FINANCES COMPTABILITE ET GESTION DES ENTREPRISES": {
+    "parc_id": "42",
+    "classes": [
+      "LPCF3",
+      "SLPACG3",
+      "SLPCF3",
+      "SLPGE3A",
+      "FLPCF3",
+      "FLPGE3A",
+      "LPACG3",
+      "LPGE3_ST"
+    ],
+    "niv_id": "16"
+  },
+  "BTS INFORMATIQUE DEVELOPPEUR D'APPLICATIONS": {
+    "parc_id": "53",
+    "classes": [
+      "LPRGL3",
+      "SLPRGL3"
+    ],
+    "niv_id": "16"
+  }
+}
